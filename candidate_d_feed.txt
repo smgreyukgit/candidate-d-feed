@@ -271,10 +271,13 @@ Carrigans Grove BSP 6.00 LOSER Dundalk 27th Nov
 2026-11-28
 Knight Of Allen BSP 6.05 WINNER Newbury 28th Nov
 Raffles Dolce Vita BSP 5.80 WINNER Fairyhouse 28th Nov
-Downloading dwbfpricesukwin30112026.csv
-Downloading dwbfpricesirewin30112026.csv
 
 2026-11-29
 Steal The Moves BSP 5.40 WINNER Carlisle 29th Nov
 Lazare De Star BSP 5.62 LOSER Fairyhouse 29th Nov
 Bossofthebrownies BSP 6.00 LOSER Fairyhouse 29th Nov
+Downloading dwbfpricesukwin01122026.csv
+Downloading dwbfpricesirewin01122026.csv
+
+2026-11-30
+Teggy Lasso BSP 5.85 LOSER Wolverhampton 30th Nov
