@@ -1,88 +1,202 @@
 {
   "source_system": "independent-shadow-v1",
-  "as_of_uk": "2026-12-02T16:15:29+00:00",
+  "as_of_uk": "2026-12-03T20:35:34+00:00",
   "unresolved": 0,
   "portfolios": {
     "NAP-only": {
       "flat": {
-        "bank_gbp": "900",
-        "pnl_gbp": "0",
+        "bank_gbp": "890.00",
+        "pnl_gbp": "-10.00",
         "wins": 0,
-        "losses": 0,
-        "total_staked_gbp": "0",
-        "roi_pct": null,
-        "max_drawdown_gbp": "0",
-        "longest_losing_streak": 0,
+        "losses": 1,
+        "total_staked_gbp": "10",
+        "roi_pct": "-100.00",
+        "max_drawdown_gbp": "10.00",
+        "longest_losing_streak": 1,
         "next_stake_gbp": "10.00",
         "progression_blocked": false,
-        "ledger": []
+        "ledger": [
+          {
+            "key": "2026-12-03/951541/1133957",
+            "horse": "Noble Recall",
+            "outcome": "LOSS",
+            "stake_gbp": "10",
+            "reference_price": 5.5,
+            "pnl_gbp": "-10",
+            "bank_after_gbp": "890.00"
+          }
+        ]
       },
       "x1.5_cap30": {
-        "bank_gbp": "900",
-        "pnl_gbp": "0",
+        "bank_gbp": "890.00",
+        "pnl_gbp": "-10.00",
         "wins": 0,
-        "losses": 0,
-        "total_staked_gbp": "0",
-        "roi_pct": null,
-        "max_drawdown_gbp": "0",
-        "longest_losing_streak": 0,
-        "next_stake_gbp": "10.00",
+        "losses": 1,
+        "total_staked_gbp": "10",
+        "roi_pct": "-100.00",
+        "max_drawdown_gbp": "10.00",
+        "longest_losing_streak": 1,
+        "next_stake_gbp": "15.00",
         "progression_blocked": false,
-        "ledger": []
+        "ledger": [
+          {
+            "key": "2026-12-03/951541/1133957",
+            "horse": "Noble Recall",
+            "outcome": "LOSS",
+            "stake_gbp": "10",
+            "reference_price": 5.5,
+            "pnl_gbp": "-10",
+            "bank_after_gbp": "890.00"
+          }
+        ]
       },
       "x2_cap40": {
-        "bank_gbp": "900",
-        "pnl_gbp": "0",
+        "bank_gbp": "890.00",
+        "pnl_gbp": "-10.00",
         "wins": 0,
-        "losses": 0,
-        "total_staked_gbp": "0",
-        "roi_pct": null,
-        "max_drawdown_gbp": "0",
-        "longest_losing_streak": 0,
-        "next_stake_gbp": "10.00",
+        "losses": 1,
+        "total_staked_gbp": "10",
+        "roi_pct": "-100.00",
+        "max_drawdown_gbp": "10.00",
+        "longest_losing_streak": 1,
+        "next_stake_gbp": "20.00",
         "progression_blocked": false,
-        "ledger": []
+        "ledger": [
+          {
+            "key": "2026-12-03/951541/1133957",
+            "horse": "Noble Recall",
+            "outcome": "LOSS",
+            "stake_gbp": "10",
+            "reference_price": 5.5,
+            "pnl_gbp": "-10",
+            "bank_after_gbp": "890.00"
+          }
+        ]
       }
     },
     "Top-3": {
       "flat": {
-        "bank_gbp": "900",
-        "pnl_gbp": "0",
-        "wins": 0,
-        "losses": 0,
-        "total_staked_gbp": "0",
-        "roi_pct": null,
-        "max_drawdown_gbp": "0",
-        "longest_losing_streak": 0,
+        "bank_gbp": "918.00",
+        "pnl_gbp": "18.00",
+        "wins": 1,
+        "losses": 2,
+        "total_staked_gbp": "30",
+        "roi_pct": "60.00",
+        "max_drawdown_gbp": "20.00",
+        "longest_losing_streak": 2,
         "next_stake_gbp": "10.00",
         "progression_blocked": false,
-        "ledger": []
+        "ledger": [
+          {
+            "key": "2026-12-03/951554/1081942",
+            "horse": "Woodstock City",
+            "outcome": "LOSS",
+            "stake_gbp": "10",
+            "reference_price": 2.1,
+            "pnl_gbp": "-10",
+            "bank_after_gbp": "890.00"
+          },
+          {
+            "key": "2026-12-03/951541/1133957",
+            "horse": "Noble Recall",
+            "outcome": "LOSS",
+            "stake_gbp": "10",
+            "reference_price": 5.5,
+            "pnl_gbp": "-10",
+            "bank_after_gbp": "880.00"
+          },
+          {
+            "key": "2026-12-03/951544/1098886",
+            "horse": "Golspie",
+            "outcome": "WIN",
+            "stake_gbp": "10",
+            "reference_price": 5.0,
+            "pnl_gbp": "38.00",
+            "bank_after_gbp": "918.00"
+          }
+        ]
       },
       "x1.5_cap30": {
-        "bank_gbp": "900",
-        "pnl_gbp": "0",
-        "wins": 0,
-        "losses": 0,
-        "total_staked_gbp": "0",
-        "roi_pct": null,
-        "max_drawdown_gbp": "0",
-        "longest_losing_streak": 0,
+        "bank_gbp": "960.50",
+        "pnl_gbp": "60.50",
+        "wins": 1,
+        "losses": 2,
+        "total_staked_gbp": "47.50",
+        "roi_pct": "127.37",
+        "max_drawdown_gbp": "25.00",
+        "longest_losing_streak": 2,
         "next_stake_gbp": "10.00",
         "progression_blocked": false,
-        "ledger": []
+        "ledger": [
+          {
+            "key": "2026-12-03/951554/1081942",
+            "horse": "Woodstock City",
+            "outcome": "LOSS",
+            "stake_gbp": "10",
+            "reference_price": 2.1,
+            "pnl_gbp": "-10",
+            "bank_after_gbp": "890.00"
+          },
+          {
+            "key": "2026-12-03/951541/1133957",
+            "horse": "Noble Recall",
+            "outcome": "LOSS",
+            "stake_gbp": "15.0",
+            "reference_price": 5.5,
+            "pnl_gbp": "-15.0",
+            "bank_after_gbp": "875.00"
+          },
+          {
+            "key": "2026-12-03/951544/1098886",
+            "horse": "Golspie",
+            "outcome": "WIN",
+            "stake_gbp": "22.50",
+            "reference_price": 5.0,
+            "pnl_gbp": "85.50",
+            "bank_after_gbp": "960.50"
+          }
+        ]
       },
       "x2_cap40": {
-        "bank_gbp": "900",
-        "pnl_gbp": "0",
-        "wins": 0,
-        "losses": 0,
-        "total_staked_gbp": "0",
-        "roi_pct": null,
-        "max_drawdown_gbp": "0",
-        "longest_losing_streak": 0,
+        "bank_gbp": "1022.00",
+        "pnl_gbp": "122.00",
+        "wins": 1,
+        "losses": 2,
+        "total_staked_gbp": "70",
+        "roi_pct": "174.29",
+        "max_drawdown_gbp": "30.00",
+        "longest_losing_streak": 2,
         "next_stake_gbp": "10.00",
         "progression_blocked": false,
-        "ledger": []
+        "ledger": [
+          {
+            "key": "2026-12-03/951554/1081942",
+            "horse": "Woodstock City",
+            "outcome": "LOSS",
+            "stake_gbp": "10",
+            "reference_price": 2.1,
+            "pnl_gbp": "-10",
+            "bank_after_gbp": "890.00"
+          },
+          {
+            "key": "2026-12-03/951541/1133957",
+            "horse": "Noble Recall",
+            "outcome": "LOSS",
+            "stake_gbp": "20",
+            "reference_price": 5.5,
+            "pnl_gbp": "-20",
+            "bank_after_gbp": "870.00"
+          },
+          {
+            "key": "2026-12-03/951544/1098886",
+            "horse": "Golspie",
+            "outcome": "WIN",
+            "stake_gbp": "40",
+            "reference_price": 5.0,
+            "pnl_gbp": "152.00",
+            "bank_after_gbp": "1022.00"
+          }
+        ]
       }
     }
   },

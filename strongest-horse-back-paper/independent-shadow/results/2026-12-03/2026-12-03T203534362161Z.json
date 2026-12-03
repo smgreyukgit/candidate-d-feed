@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-03",
+  "reconciled_at_uk": "2026-12-03T20:35:34+00:00",
+  "results": [
+    {
+      "race_id": "951541",
+      "horse_id": "1133957",
+      "horse": "Noble Recall",
+      "outcome": "LOSS",
+      "position": 4,
+      "nonfinish_reason": null,
+      "source_url": "https://www.sportinglife.com/racing/results/2026-12-03/market-rasen/951541/it-pays-to-buy-irish-handicap-chase",
+      "stage": "WEIGHEDIN",
+      "payload_sha256": "906eac236ae2a6f7c70236e123d67d8a1f963195d98b57805b0bc06ffd663c94",
+      "verified_at_uk": "2026-12-03T20:35:35+00:00",
+      "betfair_bsp": null,
+      "bsp_note": "No verified Betfair BSP"
+    },
+    {
+      "race_id": "951554",
+      "horse_id": "1081942",
+      "horse": "Woodstock City",
+      "outcome": "LOSS",
+      "position": 4,
+      "nonfinish_reason": null,
+      "source_url": "https://www.sportinglife.com/racing/results/2026-12-03/wincanton/951554/weatherbys-stallion-book-handicap-hurdle",
+      "stage": "WEIGHEDIN",
+      "payload_sha256": "7be0d0e4ac6d07669691b1b994639ca5a5f433f6d15bbb56d8e070d97c1de840",
+      "verified_at_uk": "2026-12-03T20:35:36+00:00",
+      "betfair_bsp": null,
+      "bsp_note": "No verified Betfair BSP"
+    },
+    {
+      "race_id": "951544",
+      "horse_id": "1098886",
+      "horse": "Golspie",
+      "outcome": "WIN",
+      "position": 1,
+      "nonfinish_reason": null,
+      "source_url": "https://www.sportinglife.com/racing/results/2026-12-03/southwell/951544/midnite-ain-t-your-grandad-s-bookie-handicap",
+      "stage": "WEIGHEDIN",
+      "payload_sha256": "420eddf3bfc714a52c854728727c900b2abdcf754066e95c3196030871994565",
+      "verified_at_uk": "2026-12-03T20:35:36+00:00",
+      "betfair_bsp": null,
+      "bsp_note": "No verified Betfair BSP"
+    }
+  ]
+}
