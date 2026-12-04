@@ -282,8 +282,12 @@ Teggy Lasso BSP 5.85 LOSER Wolverhampton 30th Nov
 
 2026-12-01
 Reciprocated BSP 5.30 LOSER Wolverhampton 1st Dec
-Downloading dwbfpricesukwin03122026.csv
-Downloading dwbfpricesirewin03122026.csv
 
 2026-12-02
 Uncle Sam BSP 5.45 LOSER Newcastle 2nd Dec
+Downloading dwbfpricesukwin04122026.csv
+Downloading dwbfpricesirewin04122026.csv
+
+2026-12-03
+Mild Magic BSP 6.17 WINNER Market Rasen 3rd Dec
+Ersudaly BSP 5.80 LOSER Thurles 3rd Dec
