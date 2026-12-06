@@ -289,9 +289,12 @@ Uncle Sam BSP 5.45 LOSER Newcastle 2nd Dec
 2026-12-03
 Mild Magic BSP 6.17 WINNER Market Rasen 3rd Dec
 Ersudaly BSP 5.80 LOSER Thurles 3rd Dec
-Downloading dwbfpricesukwin05122026.csv
-Downloading dwbfpricesirewin05122026.csv
 
 2026-12-04
 Titian BSP 5.28 LOSER Newcastle 4th Dec
 Bibendum BSP 5.30 WINNER Newcastle 4th Dec
+Downloading dwbfpricesukwin06122026.csv
+Downloading dwbfpricesirewin06122026.csv
+
+2026-12-05
+Flosdabos BSP 6.43 LOSER Wetherby 5th Dec
