@@ -293,8 +293,12 @@ Ersudaly BSP 5.80 LOSER Thurles 3rd Dec
 2026-12-04
 Titian BSP 5.28 LOSER Newcastle 4th Dec
 Bibendum BSP 5.30 WINNER Newcastle 4th Dec
-Downloading dwbfpricesukwin06122026.csv
-Downloading dwbfpricesirewin06122026.csv
 
 2026-12-05
 Flosdabos BSP 6.43 LOSER Wetherby 5th Dec
+Downloading dwbfpricesukwin07122026.csv
+Downloading dwbfpricesirewin07122026.csv
+
+2026-12-06
+Berwick Law BSP 5.60 WINNER Kelso 6th Dec
+Deep Warrior BSP 5.90 LOSER Cork 6th Dec
