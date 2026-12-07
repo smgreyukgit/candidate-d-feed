@@ -1,7 +1,7 @@
 {
   "model": "synthetic-place-only-v1",
   "forward_start_date": "2026-11-21",
-  "as_of_uk": "2026-12-06T19:27:20+00:00",
+  "as_of_uk": "2026-12-07T01:58:32+00:00",
   "portfolios": {
     "NAP-only": {
       "bank_gbp": "890.00",
