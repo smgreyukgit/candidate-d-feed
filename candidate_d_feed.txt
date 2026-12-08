@@ -296,9 +296,15 @@ Bibendum BSP 5.30 WINNER Newcastle 4th Dec
 
 2026-12-05
 Flosdabos BSP 6.43 LOSER Wetherby 5th Dec
-Downloading dwbfpricesukwin07122026.csv
-Downloading dwbfpricesirewin07122026.csv
 
 2026-12-06
 Berwick Law BSP 5.60 WINNER Kelso 6th Dec
 Deep Warrior BSP 5.90 LOSER Cork 6th Dec
+Downloading dwbfpricesukwin08122026.csv
+Downloading dwbfpricesirewin08122026.csv
+
+2026-12-07
+Mythical Composer BSP 5.30 LOSER Wolverhampton 7th Dec
+Alfa Kellenic BSP 5.30 WINNER Wolverhampton 7th Dec
+Burning It Up BSP 5.50 LOSER Musselburgh 7th Dec
+Twilight Madness BSP 5.39 LOSER Lingfield 7th Dec
