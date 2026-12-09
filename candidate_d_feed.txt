@@ -300,11 +300,18 @@ Flosdabos BSP 6.43 LOSER Wetherby 5th Dec
 2026-12-06
 Berwick Law BSP 5.60 WINNER Kelso 6th Dec
 Deep Warrior BSP 5.90 LOSER Cork 6th Dec
-Downloading dwbfpricesukwin08122026.csv
-Downloading dwbfpricesirewin08122026.csv
 
 2026-12-07
 Mythical Composer BSP 5.30 LOSER Wolverhampton 7th Dec
 Alfa Kellenic BSP 5.30 WINNER Wolverhampton 7th Dec
 Burning It Up BSP 5.50 LOSER Musselburgh 7th Dec
 Twilight Madness BSP 5.39 LOSER Lingfield 7th Dec
+Downloading dwbfpricesukwin09122026.csv
+Downloading dwbfpricesirewin09122026.csv
+
+2026-12-08
+Chosen Hero BSP 5.50 LOSER Fontwell 8th Dec
+Mister Moet BSP 6.20 WINNER Wolverhampton 8th Dec
+Luna Beaux BSP 6.20 LOSER Wolverhampton 8th Dec
+Talis Evolvere BSP 5.70 LOSER Southwell 8th Dec
+Magic Hands Noel BSP 6.15 LOSER Punchestown 8th Dec
