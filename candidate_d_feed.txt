@@ -306,8 +306,6 @@ Mythical Composer BSP 5.30 LOSER Wolverhampton 7th Dec
 Alfa Kellenic BSP 5.30 WINNER Wolverhampton 7th Dec
 Burning It Up BSP 5.50 LOSER Musselburgh 7th Dec
 Twilight Madness BSP 5.39 LOSER Lingfield 7th Dec
-Downloading dwbfpricesukwin09122026.csv
-Downloading dwbfpricesirewin09122026.csv
 
 2026-12-08
 Chosen Hero BSP 5.50 LOSER Fontwell 8th Dec
@@ -315,3 +313,9 @@ Mister Moet BSP 6.20 WINNER Wolverhampton 8th Dec
 Luna Beaux BSP 6.20 LOSER Wolverhampton 8th Dec
 Talis Evolvere BSP 5.70 LOSER Southwell 8th Dec
 Magic Hands Noel BSP 6.15 LOSER Punchestown 8th Dec
+Downloading dwbfpricesukwin10122026.csv
+Downloading dwbfpricesirewin10122026.csv
+
+2026-12-09
+Sonny Hayes BSP 5.80 WINNER Dundalk 9th Dec
+Leannespour BSP 6.00 LOSER Dundalk 9th Dec
