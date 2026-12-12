@@ -317,10 +317,13 @@ Magic Hands Noel BSP 6.15 LOSER Punchestown 8th Dec
 2026-12-09
 Sonny Hayes BSP 5.80 WINNER Dundalk 9th Dec
 Leannespour BSP 6.00 LOSER Dundalk 9th Dec
-Downloading dwbfpricesukwin11122026.csv
-Downloading dwbfpricesirewin11122026.csv
 
 2026-12-10
 Leo Wood BSP 5.83 LOSER Warwick 10th Dec
 Soldiers Leap BSP 5.40 LOSER Warwick 10th Dec
 Girls Best Friend BSP 5.30 LOSER Warwick 10th Dec
+Downloading dwbfpricesukwin12122026.csv
+Downloading dwbfpricesirewin12122026.csv
+
+2026-12-11
+Harry Mole BSP 5.70 LOSER Southwell 11th Dec
