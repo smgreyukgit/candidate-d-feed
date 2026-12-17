@@ -337,7 +337,12 @@ Radiator Springs BSP 5.59 LOSER Navan 13th Dec
 
 2026-12-14
 Rye BSP 5.50 LOSER Wolverhampton 14th Dec
-Downloading dwbfpricesukwin16122026.csv
-Downloading dwbfpricesirewin16122026.csv
 
 2026-12-15
+Downloading dwbfpricesukwin17122026.csv
+Downloading dwbfpricesirewin17122026.csv
+
+2026-12-16
+Lance Les Des BSP 5.30 WINNER Ayr 16th Dec
+Silent Sadhu BSP 6.02 LOSER Southwell 16th Dec
+Sedro Woolley BSP 5.30 LOSER Dundalk 16th Dec
