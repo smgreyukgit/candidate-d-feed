@@ -344,8 +344,15 @@ Rye BSP 5.50 LOSER Wolverhampton 14th Dec
 Lance Les Des BSP 5.30 WINNER Ayr 16th Dec
 Silent Sadhu BSP 6.02 LOSER Southwell 16th Dec
 Sedro Woolley BSP 5.30 LOSER Dundalk 16th Dec
-Downloading dwbfpricesukwin18122026.csv
-Downloading dwbfpricesirewin18122026.csv
 
 2026-12-17
 Klic Boum BSP 5.99 LOSER Ffos Las 17th Dec
+Downloading dwbfpricesukwin19122026.csv
+Downloading dwbfpricesirewin19122026.csv
+
+2026-12-18
+Harry Who BSP 5.58 LOSER Southwell 18th Dec
+The Hardest Geezer BSP 5.34 WINNER Ascot 18th Dec
+Sports Coach BSP 5.82 LOSER Newcastle 18th Dec
+Dawn Flame BSP 5.30 LOSER Newcastle 18th Dec
+Goal Exceeded BSP 5.30 LOSER Dundalk 18th Dec
