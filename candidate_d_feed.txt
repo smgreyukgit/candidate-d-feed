@@ -358,7 +358,9 @@ Goal Exceeded BSP 5.30 LOSER Dundalk 18th Dec
 2026-12-19
 Tiriac BSP 5.26 LOSER Newcastle 19th Dec
 Eternal Reward BSP 6.00 LOSER Thurles 19th Dec
-Downloading dwbfpricesukwin21122026.csv
-Downloading dwbfpricesirewin21122026.csv
 
 2026-12-20
+Downloading dwbfpricesukwin22122026.csv
+Downloading dwbfpricesirewin22122026.csv
+
+2026-12-21
