@@ -374,10 +374,12 @@ Eternal Reward BSP 6.00 LOSER Thurles 19th Dec
 2026-12-26
 Network Rgb BSP 5.40 LOSER Wincanton 26th Dec
 Torpille Dagrostis BSP 5.30 LOSER Down Royal 26th Dec
-Downloading dwbfpricesukwin28122026.csv
-Downloading dwbfpricesirewin28122026.csv
 
 2026-12-27
 Atreides BSP 6.04 LOSER Hereford 27th Dec
 Lovely Hurling BSP 5.88 LOSER Leopardstown 27th Dec
 Lazare De Star BSP 6.10 LOSER Leopardstown 27th Dec
+Downloading dwbfpricesukwin29122026.csv
+Downloading dwbfpricesirewin29122026.csv
+
+2026-12-28
