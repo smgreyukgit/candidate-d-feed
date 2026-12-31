@@ -381,8 +381,11 @@ Lovely Hurling BSP 5.88 LOSER Leopardstown 27th Dec
 Lazare De Star BSP 6.10 LOSER Leopardstown 27th Dec
 
 2026-12-28
-Downloading dwbfpricesukwin30122026.csv
-Downloading dwbfpricesirewin30122026.csv
 
 2026-12-29
 Ardera Gun BSP 5.38 LOSER Limerick 29th Dec
+Downloading dwbfpricesukwin31122026.csv
+Downloading dwbfpricesirewin31122026.csv
+
+2026-12-30
+Hawthorn Street BSP 5.30 LOSER Haydock 30th Dec
