@@ -387,9 +387,13 @@ Ardera Gun BSP 5.38 LOSER Limerick 29th Dec
 
 2026-12-30
 Hawthorn Street BSP 5.30 LOSER Haydock 30th Dec
-Downloading dwbfpricesukwin01012027.csv
-Downloading dwbfpricesirewin01012027.csv
 
 2026-12-31
 Three In A Row BSP 5.38 LOSER Punchestown 31st Dec
 Nukies Artic BSP 5.46 LOSER Punchestown 31st Dec
+Downloading dwbfpricesukwin02012027.csv
+Downloading dwbfpricesirewin02012027.csv
+
+2027-01-01
+Nardaran BSP 5.40 LOSER Windsor 1st Jan
+The Cobblers Wife BSP 5.80 WINNER Tramore 1st Jan
